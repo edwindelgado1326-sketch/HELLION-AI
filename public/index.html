@@ -1,0 +1,335 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HELLION AI</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=UnifrakturMaguntia&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app" id="app">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">✠</div>
+            <div>
+                <h1>HELLION</h1>
+                <span>ARTIFICIAL INTELLIGENCE</span>
+            </div>
+        </div>
+
+        <button class="new-chat" id="newChatBtn">
+            <span>＋</span> Nuevo chat
+        </button>
+
+        <div class="menu-label">WORKSPACE</div>
+
+        <nav class="navigation">
+
+            <button class="nav-item active" data-page="chatPage">
+                <span>⌂</span> Inicio
+            </button>
+
+            <button class="nav-item" data-page="explorePage">
+                <span>◈</span> Explore
+            </button>
+
+            <button class="nav-item" data-page="libraryPage">
+                <span>▤</span> Library
+            </button>
+
+        </nav>
+
+        <div class="menu-label history-label">RECENT CHATS</div>
+
+        <div class="history-list" id="historyList"></div>
+
+        <div class="sidebar-bottom">
+            <button class="nav-item" data-page="settingsPage">
+                <span>⚙</span> Settings
+            </button>
+
+            <div class="profile">
+                <div class="avatar">H</div>
+                <div class="profile-info">
+                    <strong>HELLION USER</strong>
+                    <span>Free workspace</span>
+                </div>
+                <span class="online-dot"></span>
+            </div>
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <button class="mobile-menu" id="mobileMenu">☰</button>
+
+            <div class="topbar-title">
+                <span class="status-dot"></span>
+                HELLION <span class="red-text">AI</span>
+            </div>
+
+            <div class="topbar-right">
+                <span class="version">V 1.0</span>
+                <div class="top-avatar">H</div>
+            </div>
+
+        </header>
+
+        <!-- CHAT PAGE -->
+
+        <section class="page-container active" id="chatPage">
+
+            <div class="welcome" id="welcome">
+
+                <div class="sigil">✠</div>
+
+                <div class="welcome-tag">
+                    <span></span> INTELLIGENCE WITHOUT LIMITS
+                </div>
+
+                <h2>
+                    WELCOME TO<br>
+                    <span>HELLION</span>
+                </h2>
+
+                <p class="welcome-description">
+                    Tu conocimiento. Tu creatividad. Tu inteligencia.
+                    Una nueva forma de explorar posibilidades.
+                </p>
+
+                <div class="suggestions">
+
+                    <button class="suggestion" data-prompt="Ayúdame a crear un proyecto de programación desde cero.">
+                        <span>⌘</span>
+                        <strong>Programación</strong>
+                        <small>Construye algo nuevo</small>
+                    </button>
+
+                    <button class="suggestion" data-prompt="Dame ideas creativas para un proyecto tecnológico.">
+                        <span>✧</span>
+                        <strong>Creatividad</strong>
+                        <small>Explora nuevas ideas</small>
+                    </button>
+
+                    <button class="suggestion" data-prompt="Explícame un tema complejo de forma sencilla.">
+                        <span>◈</span>
+                        <strong>Aprendizaje</strong>
+                        <small>Descubre conocimientos</small>
+                    </button>
+
+                    <button class="suggestion" data-prompt="Ayúdame a investigar un tema y organizar la información.">
+                        <span>⌕</span>
+                        <strong>Investigación</strong>
+                        <small>Encuentra respuestas</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="chat-messages" id="chatMessages"></div>
+
+        </section>
+
+        <!-- EXPLORE PAGE -->
+
+        <section class="page-container extra-page" id="explorePage">
+
+            <div class="section-heading">
+                <span class="eyebrow">DISCOVER YOUR POTENTIAL</span>
+                <h2>EXPLORE <span>HELLION</span></h2>
+                <p>Herramientas e ideas para llevar tu creatividad más lejos.</p>
+            </div>
+
+            <div class="explore-grid">
+
+                <button class="explore-card" data-prompt="Actúa como un experto programador y ayúdame a desarrollar una aplicación desde cero.">
+                    <div class="explore-icon">⌘</div>
+                    <h3>Code Assistant</h3>
+                    <p>Programa, depura errores y desarrolla aplicaciones.</p>
+                    <span>EXPLORE →</span>
+                </button>
+
+                <button class="explore-card" data-prompt="Ayúdame a escribir un documento profesional y bien estructurado.">
+                    <div class="explore-icon">▤</div>
+                    <h3>Writing Studio</h3>
+                    <p>Redacción, documentos, correos y creatividad.</p>
+                    <span>EXPLORE →</span>
+                </button>
+
+                <button class="explore-card" data-prompt="Enséñame un tema nuevo con ejemplos y ejercicios prácticos.">
+                    <div class="explore-icon">◈</div>
+                    <h3>Knowledge Base</h3>
+                    <p>Aprende y comprende nuevos conocimientos.</p>
+                    <span>EXPLORE →</span>
+                </button>
+
+                <button class="explore-card" data-prompt="Ayúdame a analizar un problema paso a paso y encontrar una solución.">
+                    <div class="explore-icon">⚙</div>
+                    <h3>Problem Solver</h3>
+                    <p>Analiza situaciones y encuentra soluciones.</p>
+                    <span>EXPLORE →</span>
+                </button>
+
+                <button class="explore-card" data-prompt="Dame ideas originales para crear un proyecto innovador.">
+                    <div class="explore-icon">✧</div>
+                    <h3>Idea Generator</h3>
+                    <p>Transforma ideas en proyectos.</p>
+                    <span>EXPLORE →</span>
+                </button>
+
+                <button class="explore-card" data-prompt="Actúa como un experto en tecnología y explícame las tendencias tecnológicas actuales.">
+                    <div class="explore-icon">⌬</div>
+                    <h3>Tech Assistant</h3>
+                    <p>Explora tecnología, hardware y software.</p>
+                    <span>EXPLORE →</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- LIBRARY PAGE -->
+
+        <section class="page-container extra-page" id="libraryPage">
+
+            <div class="section-heading">
+                <span class="eyebrow">YOUR PERSONAL ARCHIVE</span>
+                <h2>YOUR <span>LIBRARY</span></h2>
+                <p>Tus conversaciones guardadas en HELLION.</p>
+            </div>
+
+            <div class="library-toolbar">
+                <input
+                    type="text"
+                    id="librarySearch"
+                    placeholder="Buscar conversaciones..."
+                >
+
+                <button class="new-chat small" id="libraryNewChat">
+                    ＋ Nuevo chat
+                </button>
+            </div>
+
+            <div class="library-list" id="libraryList"></div>
+
+        </section>
+
+        <!-- SETTINGS PAGE -->
+
+        <section class="page-container extra-page" id="settingsPage">
+
+            <div class="section-heading">
+                <span class="eyebrow">PERSONALIZE YOUR EXPERIENCE</span>
+                <h2>HELLION <span>SETTINGS</span></h2>
+                <p>Configura tu experiencia de inteligencia artificial.</p>
+            </div>
+
+            <div class="settings-panel">
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Enviar con Enter</h3>
+                        <p>Presiona Enter para enviar tus mensajes.</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="enterSetting" checked>
+                        <span></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Tema rojo HELLION</h3>
+                        <p>Activa la identidad visual roja y oscura.</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="redSetting" checked>
+                        <span></span>
+                    </label>
+                </div>
+
+                <div class="setting-item">
+                    <div>
+                        <h3>Guardar conversaciones</h3>
+                        <p>Mantén tus chats almacenados en este navegador.</p>
+                    </div>
+                    <label class="switch">
+                        <input type="checkbox" id="saveSetting" checked>
+                        <span></span>
+                    </label>
+                </div>
+
+                <div class="setting-item danger-setting">
+                    <div>
+                        <h3>Eliminar historial</h3>
+                        <p>Elimina todas las conversaciones almacenadas.</p>
+                    </div>
+                    <button class="danger-button" id="clearHistory">
+                        ELIMINAR TODO
+                    </button>
+                </div>
+
+                <div class="about">
+                    <div class="about-logo">✠</div>
+                    <h3>HELLION AI</h3>
+                    <p>Artificial Intelligence · Version 1.0</p>
+                    <span>BUILT TO THINK BEYOND LIMITS.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- COMPOSER -->
+
+        <div class="composer-wrapper" id="composerWrapper">
+
+            <div class="composer">
+
+                <textarea
+                    id="messageInput"
+                    placeholder="Escribe algo para HELLION..."
+                    rows="1"
+                ></textarea>
+
+                <button id="sendBtn" class="send-button" title="Enviar">
+                    ➤
+                </button>
+
+            </div>
+
+            <div class="composer-footer">
+                <span>✠ POWERED BY HELLION AI</span>
+                <span>La IA puede cometer errores. Verifica la información importante.</span>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
